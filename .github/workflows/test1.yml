@@ -1,0 +1,11 @@
+name: Self-Hosted Runner Test
+
+on: [push]
+
+jobs:
+  test:
+    runs-on: self-hosted
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test Runner
+        run: echo "Self-hosted runner is working!"
